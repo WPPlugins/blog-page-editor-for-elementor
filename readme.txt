@@ -2,7 +2,7 @@
 Contributors: giuse
 Tags: elementor, editor, add-on
 Requires at least: 4.6
-Tested up to: 7.2
+Tested up to: 6.4
 Stable tag: 0.0.3
 Requires PHP: 5.6
 License: GPLv2 or later
@@ -23,10 +23,6 @@ However, it depends on your theme if the blog page content appears on the blog p
 == How to edit the content of the blog page with Elementor  ==
 Install Blog Page Editor For Elementor, and that's it. No settings required for this plugin. After activation you will be able to edit the blog page with the editor of Elementor.
 
-
-== Help ==
-If you need help open a thread on the support forum of this plugin.
-Please, before posting enable the debugging in wp-config.php. Need a step-by-step guide? Read <a href="https://freesoul-deactivate-plugins.com/how-to-enable-debugging-in-wordpress-a-step-by-step-guide/">this detailed tutorial</a> on <a href="https://freesoul-deactivate-plugins.com/how-to-enable-debugging-in-wordpress-a-step-by-step-guide/">how to enable debugging in WordPress</a> to learn more.
 
 == Changelog ==
 
