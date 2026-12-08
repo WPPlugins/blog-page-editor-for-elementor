@@ -4,11 +4,10 @@ Plugin Name: Blog page editor for elementor
 Description: It allows you to edit the blog page content with Eementor
 Author: Jose Mortellaro
 Author URI: https://josemortellaro.com
+Plugin URI: https://josemortellaro.com
 Domain Path: /languages/
 Text Domain: blog-page-editor-for-elementor
-Version: 0.0.2
-Elementor tested up to: 3.10.0
-Elementor Pro tested up to: 3.9.2
+Version: 0.0.3
 */
 /*  This program is free software; you can redistribute it and/or modify
 it under the terms of the GNU General Public License as published by
